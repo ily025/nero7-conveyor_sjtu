@@ -1,0 +1,35 @@
+{
+  "robot_model": "Universal Robots UR5e",
+  "belt_speed_m_s": 1.0,
+  "belt_speed_changes": [
+    {
+      "time_s": 0.0,
+      "speed_m_s": 1.0
+    }
+  ],
+  "seed": 42,
+  "feed_interval_s": 2.6,
+  "camera_hz": 5.0,
+  "simulated_s": 5.700000000000238,
+  "wall_s": 7.31423607600118,
+  "fed": 1,
+  "attempts": 1,
+  "bilateral_contacts": 1,
+  "lifted": 1,
+  "placed": 1,
+  "success_rate": 1.0,
+  "pieces": [
+    {
+      "piece": 1,
+      "tless_object_id": 10,
+      "outcome": "placed",
+      "fed_at_s": 0.0,
+      "observed_at_s": 1.0000000000000007,
+      "planned_at_s": 1.749999999999918,
+      "bilateral_contact_at_s": 3.214999999999757,
+      "lifted_at_s": 3.357999999999741,
+      "first_settled_in_bin_at_s": 4.4999999999998375,
+      "max_close_tcp_error_m": 0.0004991966662601454
+    }
+  ]
+}

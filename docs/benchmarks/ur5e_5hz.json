@@ -1,0 +1,203 @@
+{
+  "robot_model": "Universal Robots UR5e",
+  "belt_speed_m_s": 1.0,
+  "belt_speed_changes": [
+    {
+      "time_s": 0.0,
+      "speed_m_s": 1.0
+    }
+  ],
+  "seed": 42,
+  "feed_interval_s": 2.6,
+  "camera_hz": 5.0,
+  "simulated_s": 42.10099999999258,
+  "wall_s": 440.42736547799996,
+  "fed": 15,
+  "attempts": 15,
+  "bilateral_contacts": 15,
+  "lifted": 15,
+  "placed": 15,
+  "success_rate": 1.0,
+  "pieces": [
+    {
+      "piece": 1,
+      "tless_object_id": 10,
+      "outcome": "placed",
+      "fed_at_s": 0.0,
+      "observed_at_s": 1.0000000000000007,
+      "planned_at_s": 1.749999999999918,
+      "bilateral_contact_at_s": 3.214999999999757,
+      "lifted_at_s": 3.357999999999741,
+      "first_settled_in_bin_at_s": 4.4999999999998375,
+      "max_close_tcp_error_m": 0.0004955869611864171
+    },
+    {
+      "piece": 2,
+      "tless_object_id": 11,
+      "outcome": "placed",
+      "fed_at_s": 2.5999999999998247,
+      "observed_at_s": 3.5999999999997145,
+      "planned_at_s": 5.1200000000000445,
+      "bilateral_contact_at_s": 5.814000000000276,
+      "lifted_at_s": 5.956000000000324,
+      "first_settled_in_bin_at_s": 7.100000000000706,
+      "max_close_tcp_error_m": 0.0005054351903774283
+    },
+    {
+      "piece": 3,
+      "tless_object_id": 13,
+      "outcome": "placed",
+      "fed_at_s": 5.200000000000071,
+      "observed_at_s": 6.200000000000405,
+      "planned_at_s": 7.7190000000009125,
+      "bilateral_contact_at_s": 8.416000000000775,
+      "lifted_at_s": 8.556000000000697,
+      "first_settled_in_bin_at_s": 9.700000000000063,
+      "max_close_tcp_error_m": 0.000627048916648314
+    },
+    {
+      "piece": 4,
+      "tless_object_id": 4,
+      "outcome": "placed",
+      "fed_at_s": 7.8000000000009395,
+      "observed_at_s": 8.800000000000562,
+      "planned_at_s": 10.31999999999972,
+      "bilateral_contact_at_s": 11.013999999999335,
+      "lifted_at_s": 11.157999999999255,
+      "first_settled_in_bin_at_s": 12.279999999998633,
+      "max_close_tcp_error_m": 0.00045309848921262877
+    },
+    {
+      "piece": 5,
+      "tless_object_id": 1,
+      "outcome": "placed",
+      "fed_at_s": 10.399999999999675,
+      "observed_at_s": 11.399999999999121,
+      "planned_at_s": 12.91799999999828,
+      "bilateral_contact_at_s": 13.615999999997893,
+      "lifted_at_s": 13.756999999997815,
+      "first_settled_in_bin_at_s": 14.899999999997181,
+      "max_close_tcp_error_m": 0.00048295422087844277
+    },
+    {
+      "piece": 6,
+      "tless_object_id": 15,
+      "outcome": "placed",
+      "fed_at_s": 12.999999999998234,
+      "observed_at_s": 13.99999999999768,
+      "planned_at_s": 15.519999999996838,
+      "bilateral_contact_at_s": 16.213999999996833,
+      "lifted_at_s": 16.355999999997007,
+      "first_settled_in_bin_at_s": 17.499999999998405,
+      "max_close_tcp_error_m": 0.0004966664787500339
+    },
+    {
+      "piece": 7,
+      "tless_object_id": 24,
+      "outcome": "placed",
+      "fed_at_s": 15.599999999996793,
+      "observed_at_s": 16.599999999997305,
+      "planned_at_s": 18.11899999999916,
+      "bilateral_contact_at_s": 18.81200000000001,
+      "lifted_at_s": 18.957000000000185,
+      "first_settled_in_bin_at_s": 20.080000000001558,
+      "max_close_tcp_error_m": 0.00042226562979724534
+    },
+    {
+      "piece": 8,
+      "tless_object_id": 14,
+      "outcome": "placed",
+      "fed_at_s": 18.19999999999926,
+      "observed_at_s": 19.200000000000482,
+      "planned_at_s": 20.717000000002336,
+      "bilateral_contact_at_s": 21.41500000000319,
+      "lifted_at_s": 21.558000000003364,
+      "first_settled_in_bin_at_s": 22.70000000000476,
+      "max_close_tcp_error_m": 0.00048331714381817084
+    },
+    {
+      "piece": 9,
+      "tless_object_id": 6,
+      "outcome": "placed",
+      "fed_at_s": 20.800000000002438,
+      "observed_at_s": 21.80000000000366,
+      "planned_at_s": 23.320000000005518,
+      "bilateral_contact_at_s": 24.013000000006365,
+      "lifted_at_s": 24.15600000000654,
+      "first_settled_in_bin_at_s": 25.300000000007937,
+      "max_close_tcp_error_m": 0.0005083758128783333
+    },
+    {
+      "piece": 10,
+      "tless_object_id": 3,
+      "outcome": "placed",
+      "fed_at_s": 23.400000000005615,
+      "observed_at_s": 24.400000000006838,
+      "planned_at_s": 25.919000000008694,
+      "bilateral_contact_at_s": 26.615000000009545,
+      "lifted_at_s": 26.757000000009718,
+      "first_settled_in_bin_at_s": 27.900000000011115,
+      "max_close_tcp_error_m": 0.0004874500700542525
+    },
+    {
+      "piece": 11,
+      "tless_object_id": 5,
+      "outcome": "placed",
+      "fed_at_s": 26.000000000008793,
+      "observed_at_s": 27.000000000010015,
+      "planned_at_s": 28.520000000011873,
+      "bilateral_contact_at_s": 29.211000000012717,
+      "lifted_at_s": 29.355000000012893,
+      "first_settled_in_bin_at_s": 30.500000000014293,
+      "max_close_tcp_error_m": 0.0005053347612705161
+    },
+    {
+      "piece": 12,
+      "tless_object_id": 16,
+      "outcome": "placed",
+      "fed_at_s": 28.60000000001197,
+      "observed_at_s": 29.600000000013193,
+      "planned_at_s": 31.117000000015047,
+      "bilateral_contact_at_s": 31.811000000015895,
+      "lifted_at_s": 31.95300000001607,
+      "first_settled_in_bin_at_s": 33.10000000001356,
+      "max_close_tcp_error_m": 0.0003636289544684839
+    },
+    {
+      "piece": 13,
+      "tless_object_id": 2,
+      "outcome": "placed",
+      "fed_at_s": 31.200000000015148,
+      "observed_at_s": 32.200000000015656,
+      "planned_at_s": 33.71700000001212,
+      "bilateral_contact_at_s": 34.4130000000105,
+      "lifted_at_s": 34.556000000010165,
+      "first_settled_in_bin_at_s": 35.7000000000075,
+      "max_close_tcp_error_m": 0.00048714585255314573
+    },
+    {
+      "piece": 14,
+      "tless_object_id": 20,
+      "outcome": "placed",
+      "fed_at_s": 33.80000000001193,
+      "observed_at_s": 34.8000000000096,
+      "planned_at_s": 36.31800000000606,
+      "bilateral_contact_at_s": 37.01200000000444,
+      "lifted_at_s": 37.15300000000411,
+      "first_settled_in_bin_at_s": 38.30000000000144,
+      "max_close_tcp_error_m": 0.0008164713827649083
+    },
+    {
+      "piece": 15,
+      "tless_object_id": 12,
+      "outcome": "placed",
+      "fed_at_s": 36.40000000000587,
+      "observed_at_s": 37.40000000000354,
+      "planned_at_s": 38.916000000000004,
+      "bilateral_contact_at_s": 39.61199999999838,
+      "lifted_at_s": 39.75499999999805,
+      "first_settled_in_bin_at_s": 40.89999999999538,
+      "max_close_tcp_error_m": 0.0004948191171332675
+    }
+  ]
+}

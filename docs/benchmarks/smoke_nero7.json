@@ -1,0 +1,35 @@
+{
+  "robot_model": "NERO7",
+  "belt_speed_m_s": 1.0,
+  "belt_speed_changes": [
+    {
+      "time_s": 0.0,
+      "speed_m_s": 1.0
+    }
+  ],
+  "seed": 42,
+  "feed_interval_s": 2.6,
+  "camera_hz": 5.0,
+  "simulated_s": 5.700000000000238,
+  "wall_s": 10.051660090999576,
+  "fed": 1,
+  "attempts": 1,
+  "bilateral_contacts": 1,
+  "lifted": 1,
+  "placed": 1,
+  "success_rate": 1.0,
+  "pieces": [
+    {
+      "piece": 1,
+      "tless_object_id": 10,
+      "outcome": "placed",
+      "fed_at_s": 0.0,
+      "observed_at_s": 0.8000000000000006,
+      "planned_at_s": 1.7489999999999182,
+      "bilateral_contact_at_s": 3.213999999999757,
+      "lifted_at_s": 3.357999999999741,
+      "first_settled_in_bin_at_s": 4.4999999999998375,
+      "max_close_tcp_error_m": 0.0005217200936985684
+    }
+  ]
+}

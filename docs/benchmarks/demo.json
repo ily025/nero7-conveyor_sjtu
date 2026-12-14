@@ -1,0 +1,59 @@
+{
+  "robot_model": "NERO7",
+  "belt_speed_m_s": 1.0,
+  "belt_speed_changes": [
+    {
+      "time_s": 0.0,
+      "speed_m_s": 1.0
+    }
+  ],
+  "seed": 42,
+  "feed_interval_s": 2.6,
+  "camera_hz": 20.0,
+  "simulated_s": 10.900999999999398,
+  "wall_s": 506.7777496660001,
+  "fed": 3,
+  "attempts": 3,
+  "bilateral_contacts": 3,
+  "lifted": 3,
+  "placed": 3,
+  "success_rate": 1.0,
+  "pieces": [
+    {
+      "piece": 1,
+      "tless_object_id": 10,
+      "outcome": "placed",
+      "fed_at_s": 0.0,
+      "observed_at_s": 0.8000000000000006,
+      "planned_at_s": 1.749999999999918,
+      "bilateral_contact_at_s": 3.213999999999757,
+      "lifted_at_s": 3.357999999999741,
+      "first_settled_in_bin_at_s": 4.4999999999998375,
+      "max_close_tcp_error_m": 0.0005112348059463575
+    },
+    {
+      "piece": 2,
+      "tless_object_id": 11,
+      "outcome": "placed",
+      "fed_at_s": 2.5999999999998247,
+      "observed_at_s": 3.3999999999997366,
+      "planned_at_s": 5.119000000000044,
+      "bilateral_contact_at_s": 5.815000000000277,
+      "lifted_at_s": 5.957000000000324,
+      "first_settled_in_bin_at_s": 7.100000000000706,
+      "max_close_tcp_error_m": 0.0004520770005573667
+    },
+    {
+      "piece": 3,
+      "tless_object_id": 13,
+      "outcome": "placed",
+      "fed_at_s": 5.200000000000071,
+      "observed_at_s": 6.050000000000355,
+      "planned_at_s": 7.720000000000913,
+      "bilateral_contact_at_s": 8.418000000000774,
+      "lifted_at_s": 8.557000000000697,
+      "first_settled_in_bin_at_s": 9.700000000000063,
+      "max_close_tcp_error_m": 0.0007035952505788363
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title desc">
+<title id="title">Intercept planning time for 21 paired inputs</title>
+<desc id="desc">Means of three offline replays for each frozen input. Average planning wall time decreased from 135.45 to 96.28 milliseconds.</desc>
+<rect width="960" height="344" rx="12" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#1f3854">
+<text x="30" y="36" font-size="20" font-weight="bold">Intercept planning time</text>
+<text x="30" y="60" font-size="14" fill="#51677a">21 frozen inputs · mean of 3 replays per input</text>
+<circle cx="545" cy="38" r="6" fill="#516e91"/><text x="560" y="44" font-size="16">Before · 135.45 ms</text>
+<circle cx="755" cy="38" r="6" fill="#007f70"/><text x="770" y="44" font-size="16">After · 96.28 ms</text>
+<path d="M78 273.0 H925" stroke="#dce4ec"/><text x="66" y="278.0" font-size="14" text-anchor="end" fill="#51677a">80</text>
+<path d="M78 226.0 H925" stroke="#dce4ec"/><text x="66" y="231.0" font-size="14" text-anchor="end" fill="#51677a">100</text>
+<path d="M78 179.0 H925" stroke="#dce4ec"/><text x="66" y="184.0" font-size="14" text-anchor="end" fill="#51677a">120</text>
+<path d="M78 132.0 H925" stroke="#dce4ec"/><text x="66" y="137.0" font-size="14" text-anchor="end" fill="#51677a">140</text>
+<path d="M78 85.0 H925" stroke="#dce4ec"/><text x="66" y="90.0" font-size="14" text-anchor="end" fill="#51677a">160</text>
+<g><title>#1: 141.30 → 102.57 ms</title>
+<path d="M91 128.94 V219.97" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="91" cy="128.94" r="5.7" fill="#516e91"/><circle cx="91" cy="219.97" r="5.7" fill="#007f70"/>
+<text x="91" y="302" font-size="14" text-anchor="middle">1</text></g>
+<g><title>#2: 148.54 → 100.95 ms</title>
+<path d="M132 111.92 V223.76" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="132" cy="111.92" r="5.7" fill="#516e91"/><circle cx="132" cy="223.76" r="5.7" fill="#007f70"/>
+<text x="132" y="302" font-size="14" text-anchor="middle">2</text></g>
+<g><title>#3: 131.53 → 96.62 ms</title>
+<path d="M173 151.90 V233.94" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="173" cy="151.90" r="5.7" fill="#516e91"/><circle cx="173" cy="233.94" r="5.7" fill="#007f70"/>
+<text x="173" y="302" font-size="14" text-anchor="middle">3</text></g>
+<g><title>#4: 125.58 → 93.63 ms</title>
+<path d="M214 165.88 V240.97" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="214" cy="165.88" r="5.7" fill="#516e91"/><circle cx="214" cy="240.97" r="5.7" fill="#007f70"/>
+<text x="214" y="302" font-size="14" text-anchor="middle">4</text></g>
+<g><title>#5: 109.03 → 84.90 ms</title>
+<path d="M255 204.78 V261.48" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="255" cy="204.78" r="5.7" fill="#516e91"/><circle cx="255" cy="261.48" r="5.7" fill="#007f70"/>
+<text x="255" y="302" font-size="14" text-anchor="middle">5</text></g>
+<g><title>#6: 114.51 → 88.07 ms</title>
+<path d="M296 191.90 V254.04" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="296" cy="191.90" r="5.7" fill="#516e91"/><circle cx="296" cy="254.04" r="5.7" fill="#007f70"/>
+<text x="296" y="302" font-size="14" text-anchor="middle">6</text></g>
+<g><title>#7: 125.00 → 93.96 ms</title>
+<path d="M337 167.25 V240.19" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="337" cy="167.25" r="5.7" fill="#516e91"/><circle cx="337" cy="240.19" r="5.7" fill="#007f70"/>
+<text x="337" y="302" font-size="14" text-anchor="middle">7</text></g>
+<g><title>#8: 130.72 → 89.07 ms</title>
+<path d="M378 153.82 V251.69" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="378" cy="153.82" r="5.7" fill="#516e91"/><circle cx="378" cy="251.69" r="5.7" fill="#007f70"/>
+<text x="378" y="302" font-size="14" text-anchor="middle">8</text></g>
+<g><title>#9: 139.28 → 96.01 ms</title>
+<path d="M419 133.70 V235.37" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="419" cy="133.70" r="5.7" fill="#516e91"/><circle cx="419" cy="235.37" r="5.7" fill="#007f70"/>
+<text x="419" y="302" font-size="14" text-anchor="middle">9</text></g>
+<g><title>#10: 146.93 → 100.12 ms</title>
+<path d="M460 115.72 V225.73" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="460" cy="115.72" r="5.7" fill="#516e91"/><circle cx="460" cy="225.73" r="5.7" fill="#007f70"/>
+<text x="460" y="302" font-size="14" text-anchor="middle">10</text></g>
+<g><title>#11: 149.45 → 98.48 ms</title>
+<path d="M501 109.78 V229.56" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="501" cy="109.78" r="5.7" fill="#516e91"/><circle cx="501" cy="229.56" r="5.7" fill="#007f70"/>
+<text x="501" y="302" font-size="14" text-anchor="middle">11</text></g>
+<g><title>#12: 136.87 → 94.58 ms</title>
+<path d="M542 139.36 V238.74" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="542" cy="139.36" r="5.7" fill="#516e91"/><circle cx="542" cy="238.74" r="5.7" fill="#007f70"/>
+<text x="542" y="302" font-size="14" text-anchor="middle">12</text></g>
+<g><title>#13: 147.86 → 101.24 ms</title>
+<path d="M583 113.52 V223.09" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="583" cy="113.52" r="5.7" fill="#516e91"/><circle cx="583" cy="223.09" r="5.7" fill="#007f70"/>
+<text x="583" y="302" font-size="14" text-anchor="middle">13</text></g>
+<g><title>#14: 129.65 → 95.04 ms</title>
+<path d="M624 156.32 V237.66" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="624" cy="156.32" r="5.7" fill="#516e91"/><circle cx="624" cy="237.66" r="5.7" fill="#007f70"/>
+<text x="624" y="302" font-size="14" text-anchor="middle">14</text></g>
+<g><title>#15: 145.92 → 105.40 ms</title>
+<path d="M665 118.09 V213.32" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="665" cy="118.09" r="5.7" fill="#516e91"/><circle cx="665" cy="213.32" r="5.7" fill="#007f70"/>
+<text x="665" y="302" font-size="14" text-anchor="middle">15</text></g>
+<g><title>#16: 131.64 → 95.60 ms</title>
+<path d="M706 151.64 V236.34" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="706" cy="151.64" r="5.7" fill="#516e91"/><circle cx="706" cy="236.34" r="5.7" fill="#007f70"/>
+<text x="706" y="302" font-size="14" text-anchor="middle">16</text></g>
+<g><title>#17: 137.10 → 93.45 ms</title>
+<path d="M747 138.82 V241.39" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="747" cy="138.82" r="5.7" fill="#516e91"/><circle cx="747" cy="241.39" r="5.7" fill="#007f70"/>
+<text x="747" y="302" font-size="14" text-anchor="middle">17</text></g>
+<g><title>#18: 129.26 → 91.49 ms</title>
+<path d="M788 157.23 V246.00" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="788" cy="157.23" r="5.7" fill="#516e91"/><circle cx="788" cy="246.00" r="5.7" fill="#007f70"/>
+<text x="788" y="302" font-size="14" text-anchor="middle">18</text></g>
+<g><title>#19: 129.79 → 98.41 ms</title>
+<path d="M829 155.99 V229.74" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="829" cy="155.99" r="5.7" fill="#516e91"/><circle cx="829" cy="229.74" r="5.7" fill="#007f70"/>
+<text x="829" y="302" font-size="14" text-anchor="middle">19</text></g>
+<g><title>#20: 152.59 → 104.00 ms</title>
+<path d="M870 102.41 V216.60" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="870" cy="102.41" r="5.7" fill="#516e91"/><circle cx="870" cy="216.60" r="5.7" fill="#007f70"/>
+<text x="870" y="302" font-size="14" text-anchor="middle">20</text></g>
+<g><title>#21: 141.94 → 98.27 ms</title>
+<path d="M911 127.44 V230.06" stroke="#adc7d2" stroke-width="3"/>
+<circle cx="911" cy="127.44" r="5.7" fill="#516e91"/><circle cx="911" cy="230.06" r="5.7" fill="#007f70"/>
+<text x="911" y="302" font-size="14" text-anchor="middle">21</text></g>
+<text x="500" y="329" font-size="14" fill="#51677a" text-anchor="middle">Frozen target ID</text></g></svg>

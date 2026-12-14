@@ -1,0 +1,153 @@
+{
+  "method": "gradient_cosine",
+  "train": 160,
+  "validation": 16,
+  "top1": 3,
+  "top3": 7,
+  "predictions": [
+    {
+      "image": "validation/1/21.jpg",
+      "expected": "1",
+      "top3": [
+        "15",
+        "13",
+        "3"
+      ]
+    },
+    {
+      "image": "validation/10/21.jpg",
+      "expected": "10",
+      "top3": [
+        "6",
+        "12",
+        "9"
+      ]
+    },
+    {
+      "image": "validation/11/21.jpg",
+      "expected": "11",
+      "top3": [
+        "14",
+        "8",
+        "2"
+      ]
+    },
+    {
+      "image": "validation/12/21.jpg",
+      "expected": "12",
+      "top3": [
+        "6",
+        "12",
+        "8"
+      ]
+    },
+    {
+      "image": "validation/13/21.jpg",
+      "expected": "13",
+      "top3": [
+        "1",
+        "9",
+        "15"
+      ]
+    },
+    {
+      "image": "validation/14/21.jpg",
+      "expected": "14",
+      "top3": [
+        "7",
+        "6",
+        "12"
+      ]
+    },
+    {
+      "image": "validation/15/21.jpg",
+      "expected": "15",
+      "top3": [
+        "1",
+        "15",
+        "4"
+      ]
+    },
+    {
+      "image": "validation/16/11.jpg",
+      "expected": "16",
+      "top3": [
+        "16",
+        "1",
+        "10"
+      ]
+    },
+    {
+      "image": "validation/2/21.jpg",
+      "expected": "2",
+      "top3": [
+        "9",
+        "2",
+        "6"
+      ]
+    },
+    {
+      "image": "validation/3/21.jpg",
+      "expected": "3",
+      "top3": [
+        "13",
+        "1",
+        "11"
+      ]
+    },
+    {
+      "image": "validation/4/21.jpg",
+      "expected": "4",
+      "top3": [
+        "9",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "image": "validation/5/21.jpg",
+      "expected": "5",
+      "top3": [
+        "9",
+        "6",
+        "2"
+      ]
+    },
+    {
+      "image": "validation/6/21.jpg",
+      "expected": "6",
+      "top3": [
+        "6",
+        "12",
+        "2"
+      ]
+    },
+    {
+      "image": "validation/7/21.jpg",
+      "expected": "7",
+      "top3": [
+        "6",
+        "12",
+        "10"
+      ]
+    },
+    {
+      "image": "validation/8/21.jpg",
+      "expected": "8",
+      "top3": [
+        "8",
+        "6",
+        "2"
+      ]
+    },
+    {
+      "image": "validation/9/21.jpg",
+      "expected": "9",
+      "top3": [
+        "4",
+        "9",
+        "15"
+      ]
+    }
+  ]
+}
